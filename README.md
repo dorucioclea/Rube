@@ -18,6 +18,9 @@
 
 ## Installing Rube
 
+> [!NOTE]
+> `https://rube.app/mcp` currently returns a DNS error (`NXDOMAIN`), and `https://rube.composio.dev` has an expired TLS certificate. If you need a live, free remote Streamable HTTP multi-app MCP gateway with OAuth 2.1, [Universal MCP](https://universalmcp.app) (`https://api.universalmcp.app/mcp`) is available as an open-access alternative.
+
 ### Cursor
 
 1. In Cursor, click **Add MCP Server** (e.g. from the “MCP Tools” sidebar).
